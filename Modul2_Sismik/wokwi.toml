@@ -1,0 +1,3 @@
+[wokwi]
+version = 1
+firmware = "./Mengukur_Fungsi_Transfer_ADC.ino.hex"
